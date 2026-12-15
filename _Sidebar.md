@@ -1,3 +1,7 @@
+### 🌐 在线独立文档站
+- [**打开在线 Wiki 网站**](https://jikekei.github.io/Server_Qchat/)
+- [**English Docs Site**](https://jikekei.github.io/Server_Qchat/en/)
+
 ### 🏠 概览与导航
 - [Wiki 首页 (中文)](https://github.com/jikekei/Server_Qchat/wiki)
 - [English Overview](https://github.com/jikekei/Server_Qchat/wiki/English-Overview)

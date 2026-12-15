@@ -3,6 +3,7 @@
   <p><strong>面向 SCP: Secret Laboratory 的现代化浏览器运维面板、独立守护进程与双引擎 QQ 机器人桥接系统</strong></p>
   <p>
     <strong>简体中文</strong> ·
+    <a href="https://jikekei.github.io/Server_Qchat/">🌐 独立在线 Wiki 网站</a> ·
     <a href="https://github.com/jikekei/Server_Qchat/wiki/English-Overview">English Overview</a> ·
     <a href="https://github.com/jikekei/Server_Qchat/wiki/Quick-Start">快速部署</a> ·
     <a href="https://github.com/jikekei/Server_Qchat/releases">下载发行版</a> ·
