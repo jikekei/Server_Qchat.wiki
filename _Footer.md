@@ -1,0 +1,1 @@
+**Server_Qcha (Qridge)** · [GitHub 仓库主页](https://github.com/jikekei/Server_Qchat) · [发行版下载 (Releases)](https://github.com/jikekei/Server_Qchat/releases) · [问题反馈 (Issues)](https://github.com/jikekei/Server_Qchat/issues) · [仓库内文档 (`docs/`)](https://github.com/jikekei/Server_Qchat/tree/main/docs) · Apache License 2.0
