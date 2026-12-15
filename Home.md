@@ -100,7 +100,7 @@ graph LR
 | **掌握面板全部运维功能** | [Web 运维面板指南](https://github.com/jikekei/Server_Qchat/wiki/Web-Panel-Guide) | SteamCMD 暂存更新与回滚、系统在线更新、实时控制台、游戏管理员热配置、RBAC 与审计 |
 | **配置 QQ 机器人与查指令** | [QQ 机器人与指令大全](https://github.com/jikekei/Server_Qchat/wiki/QQ-Bot-Integration) | 腾讯官方机器人与 NapCat 接入、在线切换、玩家/管理员指令速查表、游戏内 `.ac` 报警 |
 | **查阅所有配置字段** | [配置文件参考手册](https://github.com/jikekei/Server_Qchat/wiki/Configuration-Reference) | `appsettings.Local.json`、`config.yml` 全字段字典、默认端口与目录速查表 |
-| **对接外部脚本或第三方工具** | [运维 API 与通信协议](https://github.com/jikekei/Server_Qchat/wiki/Operations-API-and-Protocol) | `/api/ops/v1` REST 接口、历史日志分页读取、`v2|` HMAC 报文与 `QGA1` 权限帧协议 |
+| **对接外部脚本或第三方工具** | [运维 API 与通信协议](https://github.com/jikekei/Server_Qchat/wiki/Operations-API-and-Protocol) | `/api/ops/v1` REST 接口、历史日志分页读取、`v2` HMAC 鉴权报文与 `QGA1` 权限帧协议 |
 | **只需无插件极简群内查服** | [轻量无插件查服版](https://github.com/jikekei/Server_Qchat/wiki/Lightweight-API-Bot) | `Server_Qchat_API` 独立组件：零服务端插件、30MB 内存、1 分钟对接 NapCat 查人数 |
 | **安全加固、编译源码或迁移** | [安全基线与构建发布](https://github.com/jikekei/Server_Qchat/wiki/Security-and-Maintenance) | 生产安全检查清单、源码编译步骤、CI/CD 发布流程、旧版 EXILED 迁移 LabAPI 对照 |
 | **遇到报错或连接失败** | [常见问题与排错 (FAQ)](https://github.com/jikekei/Server_Qchat/wiki/FAQ-and-Troubleshooting) | 面板外网访问、重置密码、`Unauthorized` 鉴权报错、`.ac` 无推送、重启限流排查 |
